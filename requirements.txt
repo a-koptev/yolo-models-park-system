@@ -1,0 +1,9 @@
+numpy==2.5.3
+ultralytics==8.4.147
+opencv-python>=4.8
+PyYAML>=6.0
+pytest>=8.0
+onnx>=1.16,<2.0
+
+# Install PyTorch, CUDA and TensorRT according to the NVIDIA compatibility
+# matrix for the target GPU/driver. The exporter requires TensorRT >= 11.
